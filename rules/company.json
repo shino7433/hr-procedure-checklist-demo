@@ -1,0 +1,10 @@
+{
+  "name": "サンプル株式会社",
+  "full_time_weekly_hours": 40,
+  "tokutei_tekiyo": true,
+  "pay_day": 25,
+  "pay_month_offset": 0,
+  "year_end_cutoff": "12-10",
+  "urgent_days": 3,
+  "calendar_covers": ["2026-12-01", "2027-12-31"]
+}
